@@ -1,7 +1,7 @@
 <Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>
-    <TargetFramework>net6.0</TargetFramework>
+    <TargetFramework>net9.0</TargetFramework>
     <PackageId>CoreExtensionsAPI</PackageId>
     <Version>1.1.6</Version>
     <Authors>MaxHwoy</Authors>
@@ -17,6 +17,7 @@
     <RepositoryType>Software Repository</RepositoryType>
     <PackageReleaseNotes>Provides extensions to System, System.IO, System.Reflection, System.Text, and soon many others will be added as well.</PackageReleaseNotes>
     <NeutralLanguage>en</NeutralLanguage>
+    <LangVersion>default</LangVersion>
   </PropertyGroup>
 
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|AnyCPU'">
